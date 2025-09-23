@@ -4,9 +4,9 @@ Your-Drive
 | (Level 1 Reference)  
 | Launch.py  
 _ _ VRC-OSCQ-UO-CONFIG  
-    | (Level 2 Reference)  
-    | VRC-OSCQUery-Universal-Opener.exe  
-    | (ETC)  
+_ _ | (Level 2 Reference)  
+_ _ | VRC-OSCQUery-Universal-Opener.exe  
+_ _ | (ETC)  
 
 
 ## Setting up your app to work with VRC-OSCQuery Universal Opener
