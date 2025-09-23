@@ -1,6 +1,6 @@
 ## Please familiarise yourself with this Directory Tree. This will be referenced within the explanations. 
 
-Your-Drive:. 
+Your-Drive 
 | (Level 1 Reference)
 | Launch.py
 >___ VRC-OSCQ-UO-CONFIG
