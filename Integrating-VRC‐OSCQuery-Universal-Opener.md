@@ -1,12 +1,12 @@
 ## Please familiarise yourself with this Directory Tree. This will be referenced within the explanations. 
 
 Your-Drive 
-| (Level 1 Reference)
-| Launch.py
-_ _ VRC-OSCQ-UO-CONFIG
-    | (Level 2 Reference)
-    | VRC-OSCQUery-Universal-Opener.exe
-    | (ETC)
+| (Level 1 Reference) \n
+| Launch.py \n
+_ _ VRC-OSCQ-UO-CONFIG \n
+    | (Level 2 Reference) \n
+    | VRC-OSCQUery-Universal-Opener.exe \n
+    | (ETC) \n
 
 
 ## Setting up your app to work with VRC-OSCQuery Universal Opener
