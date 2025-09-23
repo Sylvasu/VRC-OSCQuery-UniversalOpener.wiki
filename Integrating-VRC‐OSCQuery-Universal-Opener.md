@@ -3,7 +3,7 @@
 Your-Drive 
 | (Level 1 Reference)
 | Launch.py
->___ VRC-OSCQ-UO-CONFIG
+>_ _ VRC-OSCQ-UO-CONFIG
     | (Level 2 Reference)
     | VRC-OSCQUery-Universal-Opener.exe
     | (ETC)
