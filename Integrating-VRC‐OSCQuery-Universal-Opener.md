@@ -68,4 +68,4 @@ except KeyboardInterrupt:
 ```
 
 ### Step 4:
-You will need to run the `launch.py` first. If you understand how the script functions, you can modify it to work best for you. I recommend re-arranging the files and the directories so that your OSC App is is within the `VRC-OSCQ-UO-CONFIG` folder. The I recommend compiling the launch.py using Pyinstaller to give it a custom name and make it easier for anyone using the OSC Application.
+You will need to run the `launch.py` first. If you understand how the script functions, you can modify it to work best for you. I recommend re-arranging the files and the directories so that your OSC App is is within the `VRC-OSCQ-UO-CONFIG` (Level 2) folder. The I recommend compiling the launch.py using Pyinstaller to give it a custom name and make it easier for anyone using the OSC Application.
