@@ -11,7 +11,7 @@ _ _ | (ETC)
 
 ## Setting up your app to work with VRC-OSCQuery Universal Opener
 ### Step 1:
-You need to put your OSC application that you want to integrate with 'VRC-OSCQuery-UO' within the Level 1 directory (next to launch.py).
+You need to put your OSC application that you want to integrate with `VRC-OSCQuery-UO` within the Level 1 directory (next to launch.py).
 
 ### Step 2:
 Within Level 2, there will be the file `config.json`. Within this you will see Endpoints, name, and path.
