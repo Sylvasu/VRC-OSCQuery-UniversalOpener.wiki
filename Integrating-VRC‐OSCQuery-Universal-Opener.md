@@ -31,7 +31,7 @@ Your application will need to access the `config.json` file, read the TCP port t
 
 Here is an example of a full functioning version in python:
 
-```
+```py
 import pythonosc
 import json
 
