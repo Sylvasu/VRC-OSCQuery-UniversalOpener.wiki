@@ -35,12 +35,15 @@ Here is an example of a full functioning version in python:
 from pythonosc import udp_client, dispatcher, osc_server
 import json
 
+#Handle OSC Incoming messages
 def oscHandler(address, *args):
     print("OSC Activity Detected.")
 
+#Get the config.json data
 with open('VRC-OSCQ-UO-CONFIG\\config.json') as file:
     data = json.load(file)
 
+#Defines the locations the dispatcher will rect to.
 dispatcher_location = [
     "/avatar/parameters/Coppsu.VAVC.Contact"
 ]
