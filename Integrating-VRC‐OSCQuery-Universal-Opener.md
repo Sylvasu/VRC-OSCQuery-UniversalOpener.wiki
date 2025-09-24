@@ -21,7 +21,7 @@ Within Level 2, there will be the file `config.json`. Within this you will see E
 
 * Path: This is the path that the launch script will attempt to launch your application from. You only need to enter the path from `launch.py` to your application.
 
-### Step 3
+### Step 3:
 You will need to integrate your script into the workflow of the Universal Opener (yes I'm getting fed up of typing the name over and over). For this, you need to understand fundamentally how it works.
 
 The Universal Opener `Launch.py` first launches the `VRC-OSCQuery-UniversalOpener.exe`. This will open a TCP and UDP port with the specified endpoints you have added to the `config.json`. Once it has opened the ports, it will then open your OSC application you specified in the `config.json`. 
@@ -66,3 +66,6 @@ except KeyboardInterrupt:
 # This script falls under the BSD-3-Clause License
 # https://github.com/Yurivara/VRC-OSCQuery-UniversalOpener
 ```
+
+### Step 4:
+You will need to run the `launch.py` first. If you understand how the script functions, you can modify it to work best for you. I recommend re-arranging the files and the directories so that your OSC App is is within the `VRC-OSCQ-UO-CONFIG` folder. The I recommend compiling the launch.py using Pyinstaller to give it a custom name and make it easier for anyone using the OSC Application.
