@@ -32,7 +32,34 @@ Your application will need to access the `config.json` file, read the TCP port t
 Here is an example of a full functioning version in python:
 
 ```py
-import pythonosc
+from pythonosc import udp_client, dispatcher, osc_server
 import json
 
+def oscHandler(address, *args):
+    print("OSC Activity Detected.")
+
+with open('VRC-OSCQ-UO-CONFIG\\config.json') as file:
+    data = json.load(file)
+
+dispatcher_location = [
+    "/avatar/parameters/Coppsu.VAVC.Contact"
+]
+
+dispatcher = dispatcher.Dispatcher() #Dispatcher handling
+for location in dispatcher_location:
+    dispatcher.map(location, oscHandler)
+
+client = udp_client.SimpleUDPClient('127.0.0.1', data['udpport']) #Opens the client on the specified OSC Query Port.
+server = osc_server.ThreadingOSCUDPServer(("127.0.0.1", 9001), dispatcher) #Opens a sever on the default VRChat port to recieve to.
+
+print(f"Server is serving on {server.server_address}")
+try:
+    server.serve_forever()
+except KeyboardInterrupt:
+    print("Server stopped by user")
+    server.server_close()
+
+# https://cup0tea.online 
+# This script falls under the BSD-3-Clause License
+# https://github.com/Yurivara/VRC-OSCQuery-UniversalOpener
 ```
