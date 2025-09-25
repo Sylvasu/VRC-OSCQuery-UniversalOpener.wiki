@@ -6,5 +6,6 @@ Check that you have properly set up the `config.json` in the `*-CONFIG` folder. 
 
 ### Version
 Check that you have the latest version downloaded. If you have downloaded a `Pre-Release` Attempt to download the latest `Full-Release` version. If you already are, try rolling back to the previous version.  
+  
 `If rolling back works, please open an issue explaining the version you used, the issue encountered and the version you used that worked`
 
