@@ -7,6 +7,9 @@ Please see the side bar on detailed information on how to get this project worki
 
 OSC Query is a service that allows you to advertise a port to VRChat to stream OSC data through. This allows multiple OSC apps to interact with VRChat at once without having to use a router. This can be useful in cases such as OSC Trackers and Face Tracking. Or Face Tracking and other applications.
 
+### Commercial Usage
+
+Any and all commercial use must have some form of accreditation to this source (for example, a link to this repository). Commercial use is permitted on the basis that proper accreditation is given.
 
 ### VRC OSCQuery Lib
 
