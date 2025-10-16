@@ -2,6 +2,10 @@
 
 Please see the side bar on detailed information on how to get this project working for you.
 
+### Prerequisites
+
+You must be able to file handle JSON files and know how to use OSC normally. This simply opens the OSCQuery service and hands the ports over for use.
+
 
 ### What is `VRC-OSCQuery-UniversalOpener`?
 
