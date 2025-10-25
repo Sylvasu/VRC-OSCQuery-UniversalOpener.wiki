@@ -1,5 +1,5 @@
 ### Step 1
-Download the latest release from the [Releases](https://github.com/Yurivara/VRC-OSCQuery-UniversalOpener/releases) Tab. If possible, use the latest `Full-Release` and not `Pre-Release`. If there is only a `Pre-Release` version, the use that. 
+Download the latest release from the [Releases](https://github.com/Yurivara/VRC-OSCQuery-UniversalOpener/releases) Tab. If possible, use the latest `Full-Release` and not `Pre-Release`. If there is only a `Pre-Release` version, then use that. 
 
 ### Step 2
 Extract the File into your project location. Make sure you extract to a location that you will be working in, as you will need to integrate your project with the files.
