@@ -64,7 +64,7 @@ except KeyboardInterrupt:
 
 # https://cup0tea.online 
 # This script falls under the BSD-3-Clause License
-# https://github.com/Yurivara/VRC-OSCQuery-UniversalOpener
+# https://github.com/Sylvasu/VRC-OSCQuery-UniversalOpener
 ```
 
 ### Step 4:
